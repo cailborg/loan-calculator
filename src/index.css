@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Geist', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
+
+  --color-canvas: #f8fafb;
+  --color-surface: #ffffff;
+  --color-charcoal: #18181b;
+  --color-muted: #71717a;
+  --color-subtle: #a1a1aa;
+  --color-whisper: #e4e4e7;
+  --color-ghost: #f4f4f5;
+
+  --color-emerald-accent: #059669;
+  --color-emerald-light: #d1fae5;
+  --color-emerald-bg: #ecfdf5;
+
+  --color-rose-accent: #e11d48;
+  --color-rose-light: #ffe4e6;
+  --color-rose-bg: #fff1f2;
+
+  --color-amber-accent: #d97706;
+  --color-amber-light: #fef3c7;
+  --color-amber-bg: #fffbeb;
+
+  --color-blue-accent: #2563eb;
+  --color-blue-light: #dbeafe;
+  --color-blue-bg: #eff6ff;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-canvas);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  border: 2px solid var(--color-charcoal);
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+input[type='range']::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  border: 2px solid var(--color-charcoal);
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
